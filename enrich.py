@@ -3,7 +3,7 @@ import json
 import urllib.request
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(__file__).resolve().parent
 EPSS_API = "https://api.first.org/data/v1/epss?cve={cves}"
 KEV_FEED = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 

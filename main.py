@@ -8,7 +8,7 @@ from enrich import enrich
 from remediate import open_fix_pr, route
 from score import score
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(__file__).resolve().parent
 
 
 def main():
