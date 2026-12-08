@@ -1,0 +1,11 @@
+{
+  "scanner": "sample (stands in for grype / trivy / GCP Container Analysis)",
+  "findings": [
+    {"cve": "CVE-2021-44228", "package": "log4j-core", "installed": "2.14.1", "fixed_in": "2.17.1", "cvss": 10.0, "asset": "payments-api"},
+    {"cve": "CVE-2023-44487", "package": "grpc", "installed": "1.56.0", "fixed_in": "1.56.3", "cvss": 7.5, "asset": "public-gateway"},
+    {"cve": "CVE-2024-3094", "package": "xz-utils", "installed": "5.6.0", "fixed_in": "5.6.2", "cvss": 10.0, "asset": "build-runner"},
+    {"cve": "CVE-2023-38545", "package": "curl", "installed": "8.3.0", "fixed_in": "8.4.0", "cvss": 9.8, "asset": "build-runner"},
+    {"cve": "CVE-2022-3602", "package": "openssl", "installed": "3.0.6", "fixed_in": "3.0.7", "cvss": 7.5, "asset": "reporting-worker"},
+    {"cve": "CVE-2022-40897", "package": "setuptools", "installed": "58.1.0", "fixed_in": "65.5.1", "cvss": 5.9, "asset": "reporting-worker"}
+  ]
+}

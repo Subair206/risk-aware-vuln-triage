@@ -1,0 +1,7 @@
+{
+  "_note": "Static stand-in for a live asset/IAM inventory (e.g. Cloud Asset Inventory, IAM Recommender).",
+  "payments-api":     {"internet_facing": true,  "environment": "prod",    "iam_scope": "broad"},
+  "public-gateway":   {"internet_facing": true,  "environment": "prod",    "iam_scope": "broad"},
+  "build-runner":     {"internet_facing": false, "environment": "dev",     "iam_scope": "none"},
+  "reporting-worker": {"internet_facing": false, "environment": "staging", "iam_scope": "read_only"}
+}
